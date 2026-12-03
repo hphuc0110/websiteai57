@@ -438,5 +438,37 @@
     "date": "2026-10-26",
     "category": "Công nghệ",
     "coverImage": "/images/news/54.webp"
+  },
+  {
+    "slug": "unicef-tre-dung-ai-nhieu-quyen-rieng-tu-bi-xem-nhe",
+    "title": "Báo cáo UNICEF: Trẻ dùng AI nhiều, quyền riêng tư và an toàn bị xem nhẹ",
+    "excerpt": "UNICEF công bố phân tích về trẻ em và AI: sử dụng ngày càng rộng nhưng ít kiểm chứng thông tin, quyền riêng tư dễ bị xem nhẹ và điều kiện tiếp cận giữa các nước chênh lệch lớn.",
+    "date": "2026-12-03",
+    "category": "Giáo dục",
+    "coverImage": "/images/news/56.webp"
+  },
+  {
+    "slug": "ai-thuc-chien-2026-100-doi-chung-khao-toan-quoc",
+    "title": "AI Thực chiến 2026: 100 đội thi xuất sắc chung khảo toàn quốc",
+    "excerpt": "Gần 1.000 đội đăng ký, 80% đội vào Chung khảo có thành tích hoặc sản phẩm mang yếu tố quốc tế. Giải Nhất gồm 1 tỷ đồng tiền mặt cùng suất học bổng, đầu tư trị giá 1 triệu USD.",
+    "date": "2026-12-03",
+    "category": "Công nghệ",
+    "coverImage": "/images/news/57.webp"
+  },
+  {
+    "slug": "day-con-dung-ai-chuyen-gia-harvard",
+    "title": "Dạy con dùng AI: Chuyên gia Harvard khuyên gì cho cha mẹ?",
+    "excerpt": "Chuyên gia Harvard khuyên phụ huynh không cần là người am hiểu nhất, nhưng cần cùng con tìm hiểu, đặt ranh giới và giữ AI đúng tầm trong đời sống của trẻ.",
+    "date": "2026-12-02",
+    "category": "Giáo dục",
+    "coverImage": "/images/news/58.jpg"
+  },
+  {
+    "slug": "trung-quoc-chuan-hoa-giao-duc-ai-truong-pho-thong",
+    "title": "Trung Quốc chuẩn hóa giáo dục trí tuệ nhân tạo trong trường phổ thông",
+    "excerpt": "Bộ Giáo dục Trung Quốc công bố khung chương trình giáo dục năng lực AI cho học sinh tiểu học và trung học, nhấn mạnh giá trị, kiến thức, kỹ năng và tư duy thay vì chỉ biết dùng công cụ.",
+    "date": "2026-12-01",
+    "category": "Giáo dục",
+    "coverImage": "/images/news/59.webp"
   }
 ]

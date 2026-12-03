@@ -2254,6 +2254,191 @@ export const newsItems: NewsItem[] = [
       },
     ],
   },
+  {
+    slug: 'unicef-tre-dung-ai-nhieu-quyen-rieng-tu-bi-xem-nhe',
+    title: 'Báo cáo UNICEF: Trẻ dùng AI nhiều, quyền riêng tư và an toàn bị xem nhẹ',
+    excerpt:
+      'UNICEF công bố phân tích về trẻ em và AI: sử dụng ngày càng rộng nhưng ít kiểm chứng thông tin, quyền riêng tư dễ bị xem nhẹ và điều kiện tiếp cận giữa các nước chênh lệch lớn.',
+    date: '2026-12-03',
+    category: 'Giáo dục',
+    coverImage: '/images/news/56.webp',
+    sections: [
+      {
+        paragraphs: [
+          'Quỹ Nhi đồng Liên Hợp Quốc (UNICEF) ngày 02/02/2026 công bố phân tích về việc trẻ em tiếp cận trí tuệ nhân tạo (AI), chỉ ra thực trạng trẻ sử dụng AI ngày càng rộng nhưng ít kiểm chứng thông tin, quyền riêng tư dễ bị xem nhẹ và điều kiện tiếp cận giữa các nước chênh lệch lớn.',
+          'Bài phân tích do hai tác giả Ross Duncan và Steven Vosloo của Văn phòng Chiến lược và Bằng chứng UNICEF Innocenti thực hiện, mở đầu cho sáng kiến “Kỹ năng cho thế giới AI”, tập trung vào trẻ em ở các nước thu nhập thấp và trung bình, đặc biệt là châu Phi. Nội dung dựa trên tổng quan tài liệu và hai buổi tham vấn chuyên gia hồi tháng 10/2025.',
+        ],
+      },
+      {
+        heading: 'Trẻ dùng AI để học, sáng tạo và tâm sự',
+        paragraphs: [
+          'Theo báo cáo, nghiên cứu của UNICEF cho thấy 37% trẻ 9 đến 11 tuổi ở Argentina đã hỏi ChatGPT để tìm thông tin. Tại Brazil, nghiên cứu của Cetic.br ghi nhận 7/10 học sinh trung học có dùng internet đã dùng AI tạo sinh hỗ trợ việc học.',
+          'AI cũng được dùng để tìm kiếm sự đồng hành. Ở Mỹ, hơn một nửa thanh thiếu niên 13 đến 17 tuổi thường xuyên dùng AI theo kiểu trò chuyện với “bạn đồng hành”, gần một phần ba cho rằng các cuộc trò chuyện này thỏa mãn không kém hoặc hơn trò chuyện với người thật. Ở Italy, theo khảo sát của Save the Children, hơn 40% thiếu niên 15 đến 19 tuổi tìm đến AI khi buồn, lo lắng hoặc cần ra quyết định quan trọng.',
+        ],
+      },
+      {
+        heading: 'Ít kiểm chứng, quyền riêng tư dễ bị xem nhẹ',
+        paragraphs: [
+          'Báo cáo dẫn khảo sát ở Mexico cho biết chỉ 8% học sinh trung học thường xuyên kiểm tra độ chính xác của thông tin do AI tạo ra. Các chuyên gia cảnh báo trẻ có thể không biết điều gì an toàn để chia sẻ với hệ thống AI, đồng thời đối mặt nguy cơ bị thu thập dữ liệu và tiếp xúc nội dung không phù hợp. UNICEF đề xuất hướng tiếp cận tổng thể, vừa có hệ thống AI bảo vệ trẻ, vừa giáo dục để trẻ hiểu dữ liệu của mình được sử dụng thế nào.',
+        ],
+      },
+      {
+        heading: 'Tiếng nói của trẻ vắng bóng trong chính sách',
+        paragraphs: [
+          'Phân tích hơn 300 chính sách số của 35 quốc gia do Trường Kinh tế và Khoa học Chính trị London (LSE) thực hiện cho thấy trẻ em hiếm khi được tham vấn về cơ hội và rủi ro của công nghệ, càng ít được hỏi về giải pháp. Các tham vấn của UNICEF và Trung tâm Digital Futures for Children đều ghi nhận trẻ muốn tham gia vào thiết kế, quản lý và giám sát AI.',
+        ],
+      },
+      {
+        heading: 'Chênh lệch lớn giữa các quốc gia',
+        paragraphs: [
+          'Theo báo cáo, ở các nước thu nhập thấp, chỉ khoảng một nửa số người sở hữu điện thoại di động và 1/5 sử dụng internet. Các nước này chỉ chiếm khoảng 1% lưu lượng AI tạo sinh toàn cầu. Dữ liệu huấn luyện AI cũng thiên về một số ít ngôn ngữ phổ biến: chỉ 25 trong số 6.900 ngôn ngữ trên thế giới được dùng để huấn luyện các mô hình ngôn ngữ lớn.',
+          'Một thiếu niên 16 tuổi ở Kenya cho biết khi yêu cầu hình ảnh một đứa trẻ châu Phi, em nhận được hình một đứa trẻ da trắng.',
+          'Bên cạnh đó, AI cũng được ghi nhận có thể hỗ trợ giảm chênh lệch. Ở Ấn Độ, AI giúp cải thiện khả năng tiếp cận việc học tiếng Anh. Tại Uruguay, UNICEF đang thí điểm sách giáo khoa số dùng AI để thêm thuyết minh, chú thích hình ảnh và đơn giản hóa văn bản, giúp nhiều trẻ em, trong đó có trẻ khuyết tật, dễ tiếp cận hơn.',
+          'UNICEF Innocenti cho biết sẽ tiếp tục công bố kết quả tham vấn trẻ em về những kỹ năng các em cần trong thời đại AI. Nguồn: UNICEF Innocenti, bài “Skills for an AI world: Where we stand today”, đăng ngày 02/02/2026.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'ai-thuc-chien-2026-100-doi-chung-khao-toan-quoc',
+    title: 'AI Thực chiến 2026: 100 đội thi xuất sắc chung khảo toàn quốc',
+    excerpt:
+      'Gần 1.000 đội đăng ký, 80% đội vào Chung khảo có thành tích hoặc sản phẩm mang yếu tố quốc tế. Giải Nhất gồm 1 tỷ đồng tiền mặt cùng suất học bổng, đầu tư trị giá 1 triệu USD.',
+    date: '2026-12-03',
+    category: 'Công nghệ',
+    coverImage: '/images/news/57.webp',
+    sections: [
+      {
+        paragraphs: [
+          'Từ ngày 6 đến 8/10, Top 100 đội thi xuất sắc nhất của cuộc thi AI Thực chiến 2026 đã bước vào vòng Chung khảo toàn quốc, hướng tới mục tiêu tìm kiếm thế hệ nhân tài trí tuệ nhân tạo (AI) “đủ Đức, đủ Tài” cho Việt Nam.',
+          'Cuộc thi do Đài Truyền hình Việt Nam (VTV), Trung tâm Dữ liệu Quốc gia, Hiệp hội Dữ liệu Quốc gia và Ngân hàng TMCP Kỹ thương Việt Nam (Techcombank) phối hợp tổ chức, dưới sự bảo trợ của Bộ Công an. Mùa đầu tiên thu hút hơn 10 triệu lượt theo dõi trực tiếp trên VTV2 và VTV3. Sang mùa thứ hai, quy mô và chất lượng thí sinh đều tăng đáng kể.',
+        ],
+      },
+      {
+        heading: 'Thí sinh trẻ, nhiều thành tích quốc tế',
+        paragraphs: [
+          'Theo Ban tổ chức, cuộc thi năm nay nhận hồ sơ của gần 1.000 đội, đến từ 62 trường đại học, cao đẳng, trung học phổ thông và gần 200 doanh nghiệp, tổ chức công nghệ. Nhiều thí sinh là người Việt trẻ đang học tập, làm việc tại Australia, Canada, Trung Quốc, Nhật Bản, Singapore.',
+          'Độ tuổi trung bình của thí sinh khoảng 22,4, trong đó 60% ở nhóm 18 đến 22 tuổi. Thí sinh nhỏ tuổi nhất mới 15 tuổi.',
+          'Đáng chú ý, 80% đội vào vòng Chung khảo sở hữu chứng chỉ, thành tích hoặc sản phẩm có yếu tố quốc tế. Trong số này có đội từng phát triển hệ thống AI y tế đạt chứng nhận FDA 510(k) của Hoa Kỳ, hay công nghệ xác thực khuôn mặt đạt chuẩn iBeta/ISO 30107-3 Level 2 và đang được vận hành trong hệ thống ngân hàng. Một số đội từng có mặt tại NeurIPS 2025 (Mouse vs AI) và Global AI Challenge ở Hong Kong, nơi quy tụ hơn 200 đội từ 26 quốc gia. Một số thành viên có công trình được công bố tại các hội nghị quốc tế như EACL, INLG, NeurIPS.',
+          'Nhiều đội cũng đã đưa sản phẩm vào thực tế. Tiêu biểu là PiperTTS với hơn 350.000 người dùng, các mô hình AI tiếng Việt trên Hugging Face đạt hàng chục nghìn lượt tải mỗi tháng, hệ thống Agentic AI hỗ trợ hơn 10.000 nhân sự ngân hàng, hay sản phẩm được giới thiệu tại NVIDIA AI Day 2025. Theo Ban tổ chức, các kết quả này cho thấy cuộc thi hướng tới năng lực ứng dụng AI vào giải quyết bài toán thực tiễn, chứ không dừng ở kiến thức lý thuyết.',
+          'Tại vòng Chung khảo, các đội được đánh giá trên nhiều tiêu chí, từ nghiên cứu, thi đấu, phát triển sản phẩm đến đóng góp cho cộng đồng mã nguồn mở. Ban cố vấn, Ban giám khảo có sự tham gia của TS. Thắng Lương, Giám đốc Nghiên cứu Google DeepMind.',
+        ],
+      },
+      {
+        heading: 'Lộ trình “100 – 12 – 4 – 1”',
+        paragraphs: [
+          'AI Thực chiến 2026 được xây dựng theo lộ trình “100 – 12 – 4 – 1”, kết hợp tính cạnh tranh chuyên môn với hình thức gameshow truyền hình.',
+          'Ở vòng Chung khảo, 100 đội được chia thành 10 bảng đấu và thực hiện các bài thi kỹ năng trực tuyến. Kết thúc vòng này, 12 đội vào Bán kết, gồm 10 đội nhất bảng và 2 đội nhì có thành tích cao nhất.',
+          'Đến tháng 11/2026, 12 đội ghi hình tập trung tại trường quay, giải các bài toán thực tiễn để chọn ra 4 đội vào Chung kết. Tại Chung kết và Gala trao giải, dự kiến diễn ra trong tháng 12/2026 và tháng 1/2027, 4 đội tiếp tục xây dựng mô hình giải pháp AI ứng dụng trong các lĩnh vực trọng điểm của quốc gia.',
+        ],
+      },
+      {
+        heading: 'Giải thưởng ở mức kỷ lục',
+        paragraphs: [
+          'Tổng giá trị giải thưởng năm nay ở mức kỷ lục. Giải Nhất trị giá 1 tỷ đồng tiền mặt, kèm suất học bổng hoặc khoản đầu tư 1 triệu USD trong chương trình “Điều kỳ diệu của Techcombank” dành cho nghiên cứu và phát triển. Giải Nhì trị giá 300 triệu đồng, hai giải Ba trị giá 150 triệu đồng mỗi giải.',
+          'Ban tổ chức còn trao 8 giải phụ, mỗi giải 50 triệu đồng, gồm các hạng mục: Ứng dụng Dữ liệu, AI Startup, AI Đẳng cấp Quốc tế, Ý tưởng Xuất sắc, Sử dụng API, AI Sáng tạo, Tài năng Triển vọng và Khán giả Bình chọn.',
+        ],
+      },
+      {
+        heading: 'Đề cao an toàn và giá trị nhân văn',
+        paragraphs: [
+          'Theo quy định, sản phẩm dự thi phải tuân thủ các nguyên tắc về an toàn, bảo mật dữ liệu cá nhân, sử dụng nguồn dữ liệu sạch và không xâm phạm an ninh quốc gia. Bên cạnh năng lực kỹ thuật, Ban tổ chức kỳ vọng các sản phẩm hướng tới giá trị nhân văn và có khả năng triển khai bền vững. Đây cũng là lý do thông điệp “Kiến tạo nhân tài AI” được đặt ở vị trí trung tâm của cuộc thi.',
+          'Chuỗi chương trình AI Thực chiến 2026 phát sóng trên VTV2 từ ngày 5/11/2026 đến tháng 1/2027, đồng thời phát lại trên các nền tảng số của VTV. Đêm Gala trao giải dự kiến được truyền hình trực tiếp ngày 10/1/2027 trên VTV2 và VTV3.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'day-con-dung-ai-chuyen-gia-harvard',
+    title: 'Dạy con dùng AI: Chuyên gia Harvard khuyên gì cho cha mẹ?',
+    excerpt:
+      'Chuyên gia Harvard khuyên phụ huynh không cần là người am hiểu nhất, nhưng cần cùng con tìm hiểu, đặt ranh giới và giữ AI đúng tầm trong đời sống của trẻ.',
+    date: '2026-12-02',
+    category: 'Giáo dục',
+    coverImage: '/images/news/58.jpg',
+    sections: [
+      {
+        paragraphs: [
+          'Từ chatbot, loa thông minh đến ứng dụng học tập, trí tuệ nhân tạo (AI) đang hiện diện trong nhiều gia đình. Công nghệ này mở ra cơ hội học tập mới cho trẻ, nhưng cũng kèm theo những rủi ro đáng kể. Trả lời phỏng vấn UNICEF, bà Ying Xu, Trợ lý Giáo sư về AI trong học tập và giáo dục tại Đại học Harvard, đưa ra những gợi ý thiết thực cho phụ huynh.',
+        ],
+      },
+      {
+        heading: 'Bắt đầu từ sự tò mò của con',
+        paragraphs: [
+          'Theo bà Ying Xu, cha mẹ có thể nói chuyện về AI từ khi con còn nhỏ, bởi nhiều trẻ đã gặp AI qua đồ dùng trong nhà, bạn bè, nhà trường hay truyền thông. Thời điểm phù hợp nhất là khi con tự đặt câu hỏi. Ngay cả trẻ mầm non cũng có thể hiểu những ý đơn giản về việc AI là gì, làm được và không làm được điều gì.',
+          'Với trẻ nhỏ, cách dễ hiểu là gắn với đồ vật quen thuộc như robot hút bụi hay loa thông minh. Phụ huynh có thể giải thích rằng các thiết bị này làm theo chỉ dẫn, nhận diện quy luật hay phản hồi giọng nói, nhưng không “nghĩ” hay “cảm nhận” như con người. Cùng con đặt một câu hỏi cho chatbot rồi xem xét câu trả lời cũng là cách hiệu quả để trẻ hiểu AI trả lời thế nào và chỗ nào có thể chưa chính xác.',
+        ],
+      },
+      {
+        heading: 'Lợi ích đi kèm nguy cơ ỷ lại',
+        paragraphs: [
+          'Nghiên cứu cho thấy khi AI được thiết kế để dạy một kỹ năng hoặc kiến thức cụ thể, trẻ có thể học hiệu quả không kém so với học từ giáo viên. Tuy nhiên, bà cảnh báo một số trẻ bắt đầu đẩy trách nhiệm học tập sang AI, làm mất đi “sự vật lộn có ích” vốn cần cho việc học lâu dài. Nguy cơ lớn hơn là thói quen: khi đã quen tìm đến AI để lấy đáp án, trẻ khó bỏ thói quen đó, kể cả khi muốn thay đổi.',
+        ],
+      },
+      {
+        heading: 'Quyền riêng tư và mối quan hệ',
+        paragraphs: [
+          'Trẻ không phải lúc nào cũng nhận ra đâu là thông tin nhạy cảm. Địa chỉ hay số điện thoại thì dễ thấy, nhưng khi hỏi AI về cảm xúc, bạn bè hay sức khỏe, các em có thể tiết lộ nhiều điều rất riêng tư. Bà khuyên phụ huynh cùng con xem lại cài đặt quyền riêng tư, tìm hiểu nền tảng thu thập dữ liệu gì và khuyến khích con “dừng lại trước khi chia sẻ”. Bà cũng nhấn mạnh trách nhiệm không chỉ thuộc về gia đình: doanh nghiệp và nhà hoạch định chính sách cần thiết lập mặc định an toàn hơn cho trẻ.',
+          'Về lâu dài, bà lưu ý ba mối lo. Một là trẻ có thể tìm đến AI thay vì tìm đến con người, khi một số thanh thiếu niên cho biết trò chuyện với AI dễ hơn với bạn bè hay người lớn. Hai là các hệ thống AI thường được thiết kế để luôn dễ chịu, khiến trẻ có kỳ vọng thiếu thực tế về các mối quan hệ vốn có bất đồng và nhượng bộ. Ba là trẻ có thể bỏ lỡ cơ hội rèn giao tiếp, thấu cảm và giải quyết xung đột nếu AI chiếm chỗ của trải nghiệm đời thực.',
+        ],
+      },
+      {
+        heading: 'Ba dấu hiệu cần để ý',
+        paragraphs: [
+          'Bà Ying Xu nêu ba dấu hiệu cho thấy việc dùng AI của trẻ chưa lành mạnh: dùng quá mức, khó chịu khi bị yêu cầu dừng; thay đổi hành vi như giấu giếm, lo âu hơn hoặc tìm đến AI để được hỗ trợ cảm xúc thay vì người đáng tin cậy; và AI lấn át giấc ngủ, bài vở, thời gian với bạn bè hay sở thích. Khi gặp những dấu hiệu này, phụ huynh nên bắt đầu bằng câu hỏi nhẹ nhàng thay vì phê phán, sau đó cùng con thống nhất ranh giới đơn giản và kiểm tra định kỳ.',
+        ],
+      },
+      {
+        heading: 'Bắt đầu bằng cởi mở, không phải luật lệ',
+        paragraphs: [
+          'Với chuyện học ở trường, bà cho rằng nếu thông điệp đầu tiên là “không được gian lận bằng AI”, trẻ có thể đóng cửa. Phụ huynh nên hỏi con đang dùng AI thế nào, thấy hữu ích ở đâu, gặp khó khăn gì. Theo nghiên cứu của bà, việc trẻ lạm dụng AI làm bài thường phản ánh sự thiếu hứng thú hoặc khó khăn với môn học, còn việc tìm chatbot làm bạn có thể cho thấy điều gì đó trong đời sống xã hội của các em. Phụ huynh cũng nên hỏi nhà trường về cách đảm bảo AI hỗ trợ việc học, xử lý liêm chính học thuật và quan tâm đến sức khỏe tinh thần học sinh.',
+          'Với những phụ huynh ít thời gian tìm hiểu, bà gợi ý tham khảo xếp hạng ứng dụng AI của Common Sense Media hoặc danh sách công cụ AI được nhà trường duyệt dùng trong lớp.',
+        ],
+      },
+      {
+        heading: 'Chú ý đến AI, nhưng đặt nó đúng tầm',
+        paragraphs: [
+          'Thông điệp bà Ying Xu muốn gửi tới phụ huynh là AI quan trọng nhưng không phải toàn bộ câu chuyện. Các mối quan hệ, nếp sinh hoạt, sở thích và hệ thống hỗ trợ của trẻ quan trọng hơn bất kỳ công nghệ đơn lẻ nào. Điều quyết định không phải bản thân công nghệ, mà là môi trường nơi trẻ lớn lên, trong đó cha mẹ là một phần trung tâm.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'trung-quoc-chuan-hoa-giao-duc-ai-truong-pho-thong',
+    title: 'Trung Quốc chuẩn hóa giáo dục trí tuệ nhân tạo trong trường phổ thông',
+    excerpt:
+      'Bộ Giáo dục Trung Quốc công bố khung chương trình giáo dục năng lực AI cho học sinh tiểu học và trung học, nhấn mạnh giá trị, kiến thức, kỹ năng và tư duy thay vì chỉ biết dùng công cụ.',
+    date: '2026-12-01',
+    category: 'Giáo dục',
+    coverImage: '/images/news/59.webp',
+    sections: [
+      {
+        paragraphs: [
+          'Bộ Giáo dục Trung Quốc ngày 30/11 công bố khung chương trình giáo dục năng lực trí tuệ nhân tạo (AI) dành cho học sinh tiểu học và trung học, nhằm định hướng việc xây dựng chương trình, đổi mới phương pháp dạy học, phát triển học liệu và cải cách công tác đánh giá.',
+          'Theo phóng viên TTXVN tại Bắc Kinh, khung chương trình được thiết kế để giải quyết những bất cập trong quá trình các địa phương thúc đẩy giáo dục AI. Văn bản xác định 4 lĩnh vực trọng tâm là giá trị, kiến thức, kỹ năng và tư duy. Cách tiếp cận này nhằm tránh việc hiểu đơn giản rằng năng lực AI chỉ là tiếp thu kiến thức hay vận hành công cụ. Mục tiêu đặt ra là giúp người học hiểu và sử dụng AI đúng đắn, đồng thời tăng cường tư duy độc lập, năng lực giải quyết vấn đề và đổi mới sáng tạo.',
+        ],
+      },
+      {
+        heading: 'Yêu cầu khác nhau theo từng cấp học',
+        paragraphs: [
+          'Khung chương trình đặt ra yêu cầu khác nhau cho từng cấp học. Ở bậc tiểu học, trọng tâm là nhận thức và trải nghiệm, giúp học sinh hình thành hiểu biết ban đầu về AI và nhận thức cơ bản về các ứng dụng của công nghệ này. Lên bậc trung học cơ sở, chương trình nhấn mạnh sự hiểu biết và ứng dụng, khuyến khích học sinh tham gia các hoạt động phối hợp giữa con người và máy móc, đồng thời xây dựng ý thức sử dụng công nghệ có trách nhiệm. Đến bậc trung học phổ thông, trọng tâm chuyển sang đổi mới sáng tạo toàn diện. Học sinh được kỳ vọng thực hiện các đánh giá hệ thống, tham gia hoạt động đổi mới gắn với những nhiệm vụ phức tạp và xem xét tác động của công nghệ từ nhiều góc độ.',
+        ],
+      },
+      {
+        heading: 'Bốn lĩnh vực: giá trị, kiến thức, kỹ năng, tư duy',
+        paragraphs: [
+          'Về nội dung cụ thể, lĩnh vực giá trị hướng tới việc hình thành các giá trị đúng đắn, đề cao vai trò chủ đạo của con người, phát triển công nghệ vì mục đích tốt đẹp, đồng thời ủng hộ sự phát triển công bằng, hòa nhập, xanh, ít carbon, an toàn và có thể kiểm soát. Lĩnh vực kiến thức trang bị những hiểu biết cơ bản về nguyên lý AI và mối quan hệ giữa AI với sự phát triển xã hội, giúp học sinh có cách nhìn hợp lý, khách quan về cả cơ hội lẫn thách thức mà công nghệ này mang lại.',
+          'Ở lĩnh vực kỹ năng thực hành, học sinh cần biết chuyển các vấn đề thực tế thành những nhiệm vụ mà AI có thể hỗ trợ giải quyết, phân biệt vai trò giữa con người và máy móc. Các em cũng cần biết hướng dẫn AI hiểu rõ yêu cầu công việc để cải thiện kết quả đầu ra, đồng thời sàng lọc, đánh giá và chỉnh sửa nội dung do AI tạo ra. Với lĩnh vực tư duy, học sinh phải biết phân tích tác động của các ứng dụng AI, nhìn nhận cân bằng ưu điểm và hạn chế, nhận diện rủi ro về đạo đức và an toàn, đồng thời phát triển tư duy hệ thống, tư duy phản biện và tư duy đổi mới sáng tạo.',
+        ],
+      },
+      {
+        heading: 'Phòng ngừa rủi ro trong chương trình',
+        paragraphs: [
+          'Bên cạnh đó, nội dung phòng ngừa rủi ro cũng được đưa vào chương trình. Học sinh sẽ được nhận biết những thách thức tiềm ẩn như tiêu tốn tài nguyên, bóp méo thông tin, bất bình đẳng trong tiếp cận, khoảng cách số và các tác động đến môi trường. Qua đó, các em tránh được cả thái độ tin tưởng mù quáng vào công nghệ lẫn tâm lý bài trừ công nghệ cực đoan.',
+        ],
+      },
+    ],
+  },
 ]
 
 export function getNewsBySlug(slug: string): NewsItem | undefined {
