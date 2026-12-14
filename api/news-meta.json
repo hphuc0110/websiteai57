@@ -470,5 +470,45 @@
     "date": "2026-12-01",
     "category": "Giáo dục",
     "coverImage": "/images/news/59.webp"
+  },
+  {
+    "slug": "ai4vn-2026-le-trao-giai-ai-awards",
+    "title": "AI4VN 2026: Lễ trao giải AI Awards diễn ra chiều 5/11 tại Đại học Quốc gia Hà Nội",
+    "excerpt": "Ngày hội Trí tuệ nhân tạo Việt Nam 2026 diễn ra chiều 5/11 tại ĐHQGHN, với điểm nhấn lễ trao AI Awards 2026 vinh danh giải pháp, sản phẩm, tài năng và doanh nghiệp AI tiêu biểu.",
+    "date": "2026-11-05",
+    "category": "Công nghệ",
+    "coverImage": "/images/news/60.webp"
+  },
+  {
+    "slug": "hoc-tap-trong-ky-nguyen-so-giup-con-lam-chu-cong-nghe",
+    "title": "Học tập trong kỷ nguyên số: Giúp con làm chủ công nghệ",
+    "excerpt": "Khi AI đưa đáp án chỉ sau vài giây, giáo dục cần trả lời câu hỏi sâu hơn: con phải trưởng thành điều gì mà công nghệ không thể trưởng thành thay?",
+    "date": "2026-12-08",
+    "category": "Giáo dục",
+    "coverImage": "/images/news/61.webp"
+  },
+  {
+    "slug": "hoc-cung-ai-cong-nghe-ho-tro-khong-suy-nghi-thay",
+    "title": "Học cùng AI: Làm sao để công nghệ hỗ trợ mà không suy nghĩ thay học sinh?",
+    "excerpt": "94% học sinh Việt Nam tham gia PISA 2025 đã dùng AI để học, nhưng chỉ khoảng 70% được học cách đánh giá nội dung do AI tạo ra.",
+    "date": "2026-12-09",
+    "category": "Giáo dục",
+    "coverImage": "/images/news/62.webp"
+  },
+  {
+    "slug": "trao-giai-cuoc-thi-sang-tao-tre-quoc-gia-ai-2026",
+    "title": "Trao giải cuộc thi Sáng tạo trẻ quốc gia về AI 2026",
+    "excerpt": "Tối 28/11 tại Hà Nội, cuộc thi Sáng tạo trẻ quốc gia về AI khép lại mùa đầu tiên với hai giải Nhất thuộc về học sinh THPT chuyên Lê Quý Đôn (Đà Nẵng) và sinh viên Đại học Ngoại thương.",
+    "date": "2026-11-29",
+    "category": "Giáo dục",
+    "coverImage": "/images/news/63.webp"
+  },
+  {
+    "slug": "sau-gio-lam-san-pham-ai-san-choi-quoc-gia-dau-tien",
+    "title": "Sáu giờ làm sản phẩm AI: Học sinh, sinh viên đua tài tại sân chơi quốc gia đầu tiên của Đoàn",
+    "excerpt": "Các đội chung kết phải hoàn thiện sản phẩm AI trong 6 giờ rồi thuyết trình, bảo vệ trước giám khảo. Hai giải Nhất thuộc về học sinh Đà Nẵng và sinh viên Đại học Ngoại thương.",
+    "date": "2026-11-30",
+    "category": "Giáo dục",
+    "coverImage": "/images/news/64.webp"
   }
 ]

@@ -2439,6 +2439,228 @@ export const newsItems: NewsItem[] = [
       },
     ],
   },
+  {
+    slug: 'ai4vn-2026-le-trao-giai-ai-awards',
+    title: 'AI4VN 2026: Lễ trao giải AI Awards diễn ra chiều 5/11 tại Đại học Quốc gia Hà Nội',
+    excerpt:
+      'Ngày hội Trí tuệ nhân tạo Việt Nam 2026 diễn ra chiều 5/11 tại ĐHQGHN, với điểm nhấn lễ trao AI Awards 2026 vinh danh giải pháp, sản phẩm, tài năng và doanh nghiệp AI tiêu biểu.',
+    date: '2026-11-05',
+    category: 'Công nghệ',
+    coverImage: '/images/news/60.webp',
+    sections: [
+      {
+        paragraphs: [
+          'Ngày hội Trí tuệ nhân tạo Việt Nam năm nay xoay quanh chủ đề AI tự chủ và tương lai của việc học. Giải thưởng AI Awards 2026 sẽ vinh danh các giải pháp, sản phẩm, tài năng và doanh nghiệp AI tiêu biểu.',
+          'Ngày hội Trí tuệ nhân tạo Việt Nam (AI4VN) 2026 sẽ diễn ra từ 13h30 đến 17h00 chiều 5/11 tại Đại học Quốc gia Hà Nội (số 144 Xuân Thủy, phường Cầu Giấy, Hà Nội). Điểm nhấn của chương trình là lễ trao Giải thưởng Trí tuệ nhân tạo Việt Nam - AI Awards 2026, dự kiến diễn ra vào khung giờ 15h50 đến 16h45.',
+        ],
+      },
+      {
+        heading: 'Chủ đề AI tự chủ và tương lai của việc học',
+        paragraphs: [
+          'Năm nay, AI4VN có chủ đề “Agentic AI & The Future of Learning - AI tự chủ và tương lai của việc học”, khám phá những thay đổi mà tác nhân AI tạo ra trong nhiều lĩnh vực của đời sống, đặc biệt là giáo dục. Chương trình gồm AI Summit, AI Workshop, AI Awards, AI Expo và AI Show, với sự tham gia của các doanh nghiệp, tập đoàn lớn thảo luận về xu hướng công nghệ.',
+          'AI4VN là sự kiện thường niên từ năm 2018, do Bộ Khoa học và Công nghệ chỉ đạo, Báo VnExpress phối hợp tổ chức. Năm nay, chương trình có sự đồng hành của Đại học Quốc gia Hà Nội và FPT Online, nhằm truyền cảm hứng cho thế hệ trẻ và thúc đẩy định hướng ứng dụng AI. Theo VnExpress International, sự kiện bước sang năm thứ 9. Kỳ AI4VN 2025 tại Trung tâm Hội nghị Quốc gia thu hút hơn 1.300 người tham dự trực tiếp, khoảng 20 diễn giả và 50 doanh nghiệp trong và ngoài nước.',
+        ],
+      },
+      {
+        heading: 'AI Awards 2026: 162 hồ sơ, 110 đề cử vào sơ loại',
+        paragraphs: [
+          'AI Awards 2026 nhận hồ sơ từ ngày 15/7 đến 21/8. Cuộc thi thu hút 162 hồ sơ, trong đó 110 hồ sơ được chọn vào vòng Sơ loại. Nhóm Sản phẩm và Giải pháp AI chiếm 70% số đề cử, bên cạnh các hạng mục Tài năng AI và Doanh nghiệp AI.',
+          'Vòng Sơ loại diễn ra từ 7/9 đến 30/9, tính 50% bình chọn của độc giả và 50% điểm của Hội đồng Giám khảo. Mỗi độc giả được bình chọn một lần ở mỗi hạng mục. Sau vòng này, 17 sản phẩm, giải pháp và 16 doanh nghiệp được chọn vào Chung kết. Vòng Chung kết từ 5/10 đến 19/10, kết quả chung cuộc gồm 20% bình chọn của độc giả và 80% điểm của Hội đồng Giám khảo. Các cá nhân hoặc đơn vị vào Chung kết thuyết trình và trình diễn giải pháp trước hội đồng chuyên môn, có thể được yêu cầu trải nghiệm thực tế để phục vụ chấm điểm.',
+          'Giải thưởng dự kiến vinh danh ba giải pháp AI xuất sắc, ba sản phẩm AI xuất sắc, năm tài năng AI Việt và năm doanh nghiệp phát triển AI tiêu biểu. Theo thể lệ, giải pháp và sản phẩm dự thi phải do cá nhân, nhóm hoặc tổ chức tại Việt Nam trực tiếp nghiên cứu, phát triển, đã hoàn thiện hoặc triển khai thực tế và có minh chứng về hiệu quả. Hạng mục Tài năng AI Việt dành cho kỹ sư là công dân Việt Nam dưới 35 tuổi. Hạng mục Doanh nghiệp AI hướng đến cả doanh nghiệp phát triển công nghệ AI lẫn đơn vị ứng dụng AI hiệu quả vào thực tế. Theo VnExpress, các hồ sơ năm nay cho thấy AI đang được phát triển để giải quyết những bài toán cụ thể trong doanh nghiệp.',
+          'Ngoài cơ hội được vinh danh, các cá nhân và doanh nghiệp tham gia còn có dịp quảng bá sản phẩm trên các kênh truyền thông, kết nối với chuyên gia, nhà đầu tư và cộng đồng công nghệ.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'hoc-tap-trong-ky-nguyen-so-giup-con-lam-chu-cong-nghe',
+    title: 'Học tập trong kỷ nguyên số: Giúp con làm chủ công nghệ',
+    excerpt:
+      'Khi AI đưa đáp án chỉ sau vài giây, giáo dục cần trả lời câu hỏi sâu hơn: con phải trưởng thành điều gì mà công nghệ không thể trưởng thành thay?',
+    date: '2026-12-08',
+    category: 'Giáo dục',
+    coverImage: '/images/news/61.webp',
+    sections: [
+      {
+        paragraphs: [
+          'Một đứa trẻ hôm nay có thể hỏi máy tính bằng ngôn ngữ đời thường và nhận câu trả lời sau vài giây. Khi đáp án đến quá dễ dàng, giáo dục càng phải trả lời một câu hỏi sâu hơn: con cần trưởng thành điều gì mà công nghệ không thể trưởng thành thay con?',
+        ],
+      },
+      {
+        heading: 'Khi công nghệ không còn chỉ là công cụ tra cứu',
+        paragraphs: [
+          'Internet từng giúp con người tìm thông tin nhanh hơn. AI tạo sinh đi thêm một bước: viết văn bản, tạo hình ảnh, giải thích khái niệm và hỗ trợ lập trình. Ranh giới giữa tìm kiếm và sáng tạo vì thế đang thay đổi.',
+          'Sự phát triển ấy mở ra cơ hội lớn. Một học sinh có ý tưởng có thể thử nghiệm sớm hơn, nhận phản hồi nhanh hơn và học từ chính những lần làm chưa đúng.',
+          'Nhưng tốc độ không đồng nghĩa với hiểu biết. Một câu trả lời trôi chảy vẫn có thể sai. Một bài làm hoàn chỉnh chưa chắc cho thấy người học đã nắm được vấn đề. Vì vậy, nền tảng toán, ngôn ngữ và tư duy logic không hề cũ đi. Đó là điểm tựa để con đặt câu hỏi đúng và nhận ra khi máy trả lời sai.',
+        ],
+      },
+      {
+        heading: 'Môi trường học tập đang mở rộng',
+        paragraphs: [
+          'Công nghệ giáo dục (EdTech) tại Việt Nam đang phát triển nhanh. Theo Sách trắng Công nghệ Giáo dục Việt Nam 2025, được VTV.vn dẫn lại vào tháng 8/2025, Việt Nam nằm trong top 10 quốc gia tăng trưởng EdTech nhanh nhất thế giới.',
+          'Với người học, sự phát triển này mang đến thêm nhiều phần mềm, học liệu và hình thức học tập. Tuy nhiên, công cụ chỉ thực sự có ích khi phục vụ một mục tiêu học tập rõ ràng.',
+        ],
+      },
+      {
+        heading: 'Chuyển đổi số và AI trong giáo dục',
+        paragraphs: [
+          'Giáo dục là một trong những lĩnh vực được ưu tiên trong Chương trình Chuyển đổi số quốc gia. Quyết định 131/QĐ-TTg cũng đặt định hướng ứng dụng công nghệ và chuyển đổi số trong giáo dục đến năm 2030.',
+          'AI có thể gợi ý lộ trình và điều chỉnh nội dung theo khả năng của từng học sinh. Nhờ đó, các em có thêm điều kiện học theo nhịp độ của riêng mình.',
+          'Bên cạnh lợi ích, Bộ Giáo dục và Đào tạo cũng lưu ý các rủi ro về bảo mật thông tin, sự phụ thuộc công nghệ và đạo văn. Học sinh cần được hướng dẫn để xem AI là công cụ hỗ trợ, không phải người làm bài thay.',
+        ],
+      },
+      {
+        heading: 'Đồng hành cùng con: ba thói quen nên hình thành',
+        paragraphs: [
+          'Tự suy nghĩ trước khi hỏi AI. Con thử nêu cách giải của mình, sau đó mới đối chiếu với gợi ý của công cụ.',
+          'Kiểm tra lại thông tin. Cha mẹ có thể cùng con tìm nguồn gốc của một câu trả lời và hỏi: “Vì sao con tin điều này?”',
+          'Học qua sản phẩm cụ thể. Một dự án nhỏ giúp con vận dụng kiến thức, nhận ra lỗi sai và kiên trì cải thiện.',
+          'Công cụ con dùng hôm nay có thể nhanh chóng được thay bằng công cụ khác. Điều ở lại là sự tò mò, khả năng tự học, óc phản biện và tinh thần trách nhiệm. Giáo dục trong thời đại công nghệ không phải là cuộc đua để trẻ chạy nhanh hơn máy. Đó là hành trình giúp con hiểu mình muốn giải quyết điều gì, và dùng công nghệ để làm điều ấy một cách tử tế.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'hoc-cung-ai-cong-nghe-ho-tro-khong-suy-nghi-thay',
+    title: 'Học cùng AI: Làm sao để công nghệ hỗ trợ mà không suy nghĩ thay học sinh?',
+    excerpt:
+      '94% học sinh Việt Nam tham gia PISA 2025 đã dùng AI để học, nhưng chỉ khoảng 70% được học cách đánh giá nội dung do AI tạo ra.',
+    date: '2026-12-09',
+    category: 'Giáo dục',
+    coverImage: '/images/news/62.webp',
+    sections: [
+      {
+        paragraphs: [
+          'Trí tuệ nhân tạo (AI) đang trở thành một công cụ học tập quen thuộc. Học sinh có thể nhờ AI giải thích khái niệm, tóm tắt tài liệu hay gợi ý dàn ý chỉ trong vài giây. Sự tiện lợi ấy đặt ra một câu hỏi cho nhà trường và gia đình: dùng AI thế nào để người học vẫn thực sự học?',
+        ],
+      },
+      {
+        heading: 'Học sinh Việt Nam đang dùng AI ra sao?',
+        paragraphs: [
+          'Theo Bộ Giáo dục và Đào tạo, kết quả sơ bộ PISA 2025 cho thấy 94% học sinh Việt Nam tham gia khảo sát đã dùng AI để hỗ trợ học tập. PISA là chương trình đánh giá học sinh 15 tuổi do Tổ chức Hợp tác và Phát triển Kinh tế (OECD) thực hiện.',
+          'Cũng theo nguồn này, chỉ khoảng 70% học sinh được học cách đánh giá nội dung do AI tạo ra. Biết sử dụng công cụ mới là bước đầu. Người học còn cần biết đặt nghi vấn, đối chiếu thông tin và nhận ra câu trả lời thiếu căn cứ.',
+        ],
+      },
+      {
+        heading: 'Làm bài tốt hơn có đồng nghĩa với học tốt hơn?',
+        paragraphs: [
+          'Không phải lúc nào cũng vậy. Một thử nghiệm với gần 1.000 học sinh trung học tại Thổ Nhĩ Kỳ cho thấy điều này ở môn toán: khi luyện tập, nhóm dùng công cụ AI giống ChatGPT làm bài tốt hơn nhóm không dùng 48%. Khi thi không có AI, nhóm này lại kém nhóm không dùng 17%. Nhóm dùng AI gia sư, được thiết kế để hạn chế đưa sẵn đáp án, đạt điểm thi tương đương nhóm không dùng.',
+          'Nghiên cứu chỉ thực hiện ở một môn, tại một trường, nên chưa thể suy rộng cho mọi trường hợp. Tuy vậy, kết quả gợi ý rằng hoàn thành bài tập và nắm được kiến thức là hai việc khác nhau. Nếu AI làm phần suy luận, học sinh có thể bỏ lỡ cơ hội rèn luyện chính năng lực đó.',
+        ],
+      },
+      {
+        heading: 'Bốn thói quen học cùng AI',
+        paragraphs: [
+          'Tự suy nghĩ trước. Học sinh viết ra cách hiểu hoặc hướng giải của mình rồi mới hỏi AI.',
+          'Hỏi để được gợi ý. Thay vì xin đáp án, hãy đề nghị: “Gợi ý cho mình bước tiếp theo, đừng giải hộ”.',
+          'Kiểm chứng thông tin. Đối chiếu nội dung quan trọng với sách giáo khoa hoặc nguồn đáng tin cậy.',
+          'Giải thích lại bằng lời của mình. Nếu đóng máy mà vẫn trình bày được, người học đã hiểu bài chắc hơn.',
+          'Phụ huynh không cần là chuyên gia công nghệ để đồng hành. Một câu hỏi như “Vì sao con tin câu trả lời này đúng?” đã có thể mở ra một cuộc trò chuyện có ích.',
+        ],
+      },
+      {
+        heading: 'Giáo dục AI đã vào trường học',
+        paragraphs: [
+          'Từ năm học 2026–2027, giáo dục AI được triển khai đại trà ở trường phổ thông, với nội dung cốt lõi 12 tiết mỗi lớp trong một năm học. Mục tiêu không chỉ là kỹ năng sử dụng, mà còn gồm tư duy phản biện, kiểm chứng thông tin và sử dụng AI an toàn, có trách nhiệm.',
+          'Với học sinh muốn tìm hiểu sâu hơn, AI57 có lộ trình 6 module, bắt đầu từ Nền tảng AI và AI Tạo sinh. Chương trình hướng tới việc giúp người học làm chủ AI, không chỉ dùng AI.',
+          'Công nghệ sẽ còn thay đổi nhanh. Thói quen tự suy nghĩ và kiểm chứng là hành trang học sinh có thể mang theo qua mọi công cụ.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'trao-giai-cuoc-thi-sang-tao-tre-quoc-gia-ai-2026',
+    title: 'Trao giải cuộc thi Sáng tạo trẻ quốc gia về AI 2026',
+    excerpt:
+      'Tối 28/11 tại Hà Nội, cuộc thi Sáng tạo trẻ quốc gia về AI khép lại mùa đầu tiên với hai giải Nhất thuộc về học sinh THPT chuyên Lê Quý Đôn (Đà Nẵng) và sinh viên Đại học Ngoại thương.',
+    date: '2026-11-29',
+    category: 'Giáo dục',
+    coverImage: '/images/news/63.webp',
+    sections: [
+      {
+        paragraphs: [
+          'Tối 28/11/2026 tại Hà Nội, cuộc thi Sáng tạo trẻ quốc gia trong lĩnh vực trí tuệ nhân tạo (AI) đã khép lại mùa đầu tiên với hai giải Nhất, thuộc về học sinh Trường THPT chuyên Lê Quý Đôn (Đà Nẵng) và sinh viên Trường Đại học Ngoại thương.',
+          'Cuộc thi do Trung ương Đoàn tổ chức, thu hút 839 thí sinh thuộc 359 đội. Người dự thi đến từ gần 300 trường học, cơ sở giáo dục tại 31/34 tỉnh, thành phố.',
+        ],
+      },
+      {
+        heading: 'Sàng lọc qua ba vòng',
+        paragraphs: [
+          'Sân chơi được chia thành ba bảng: bảng A cho học sinh THCS, bảng B cho học sinh THPT và bảng C cho sinh viên cao đẳng, đại học, học viện. Ở vòng loại quốc gia, ba bảng lần lượt có 158, 96 và 105 đội.',
+          'Ban giám khảo chọn 204 đội vào vòng khu vực. Sau đó, 43 đội xuất sắc từ 11 tỉnh, thành phố giành quyền dự chung kết toàn quốc.',
+        ],
+      },
+      {
+        heading: 'Sáu giờ hoàn thiện sản phẩm',
+        paragraphs: [
+          'Trong hai ngày 27 và 28/11, 110 thí sinh bước vào vòng chung kết. Các đội thi theo hình thức Hackathon kéo dài 6 giờ, tự hoàn thiện sản phẩm rồi trình diễn, thuyết trình và bảo vệ trước hội đồng giám khảo.',
+          'Đề thi chú trọng khả năng làm chủ công nghệ, sáng tạo, tư duy phản biện và giải quyết vấn đề thực tiễn. Sản phẩm dự thi hướng đến ứng dụng AI trong giáo dục, y tế, an toàn thông tin, dịch vụ công và môi trường.',
+        ],
+      },
+      {
+        heading: 'Hai đội giành giải Nhất',
+        paragraphs: [
+          'Ở bảng B, giải Nhất thuộc về đội AI4Youth gồm Trần Huỳnh Gia Khiêm và Nguyễn Đức Trí (Trường THPT chuyên Lê Quý Đôn). Ở bảng C, đội Vika của Trường Đại học Ngoại thương giành giải cao nhất, với ba thành viên Khương Thị Hà Vi, Phạm Thái Hà và Trần Tuấn Kiệt.',
+          'Bên cạnh đó, ban tổ chức trao 7 giải Nhì, 14 giải Ba cùng các giải Khuyến khích.',
+          'Theo ban tổ chức, cuộc thi nhằm tạo môi trường để học sinh, sinh viên nghiên cứu, ứng dụng AI, đồng thời phát hiện và bồi dưỡng tài năng trẻ. Đây cũng là hoạt động của Trung ương Đoàn góp phần thực hiện Nghị quyết 57-NQ/TW của Bộ Chính trị về khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'sau-gio-lam-san-pham-ai-san-choi-quoc-gia-dau-tien',
+    title: 'Sáu giờ làm sản phẩm AI: Học sinh, sinh viên đua tài tại sân chơi quốc gia đầu tiên của Đoàn',
+    excerpt:
+      'Các đội chung kết phải hoàn thiện sản phẩm AI trong 6 giờ rồi thuyết trình, bảo vệ trước giám khảo. Hai giải Nhất thuộc về học sinh Đà Nẵng và sinh viên Đại học Ngoại thương.',
+    date: '2026-11-30',
+    category: 'Giáo dục',
+    coverImage: '/images/news/64.webp',
+    sections: [
+      {
+        paragraphs: [
+          'Không dừng ở ý tưởng, các thí sinh vào chung kết phải hoàn thiện sản phẩm trí tuệ nhân tạo (AI) trong 6 giờ, rồi tự thuyết trình và bảo vệ trước giám khảo. Sau hai ngày tranh tài tại Hà Nội, một đội học sinh Đà Nẵng và một đội sinh viên Trường Đại học Ngoại thương giành giải Nhất.',
+          'Tối 28/11, Cuộc thi Sáng tạo trẻ quốc gia trong lĩnh vực AI năm 2026 khép lại mùa đầu tiên. Cuộc thi do Trung ương Đoàn tổ chức, dành cho học sinh THCS, THPT và sinh viên cao đẳng, đại học, học viện. Mùa giải thu hút 359 đội với 839 thí sinh, đến từ gần 300 trường học, cơ sở giáo dục tại 31/34 tỉnh, thành phố.',
+        ],
+      },
+      {
+        heading: 'Sàng lọc qua từng vòng',
+        paragraphs: [
+          'Thí sinh tranh tài ở ba bảng: bảng A cho học sinh THCS, bảng B cho học sinh THPT và bảng C cho sinh viên.',
+          'Ở vòng loại quốc gia, bảng A có 158 đội, bảng B có 96 đội và bảng C có 105 đội. Vòng khu vực lần lượt còn 80, 49 và 75 đội. Chung kết có 14 đội bảng A, 14 đội bảng B và 15 đội bảng C, tổng cộng 43 đội từ vòng khu vực 204 đội.',
+          'Một điểm đáng chú ý là giám khảo gửi nhận xét về điểm mạnh, hạn chế và hướng hoàn thiện sản phẩm cho tất cả đội có hồ sơ dự thi. Kết thúc vòng khu vực, ban tổ chức xét giải cho 182 đội, gồm 43 giải Nhất, 54 giải Nhì, 65 giải Ba và 20 giải Khuyến khích.',
+        ],
+      },
+      {
+        heading: 'Không chỉ nộp sản phẩm',
+        paragraphs: [
+          'Tại vòng khu vực, mỗi nhóm đối tượng nhận một thử thách khác nhau. Học sinh ở bảng A và B cải tiến sản phẩm dựa trên góp ý của giám khảo. Sinh viên bảng C giải một bài toán mới để chứng minh khả năng vận dụng kiến thức và làm chủ công nghệ.',
+          'Cả ba bảng đều có phần phỏng vấn chuyên môn. Mục đích là xác minh thí sinh thực sự nắm được sản phẩm của mình đến đâu.',
+        ],
+      },
+      {
+        heading: 'Sáu giờ ở vòng chung kết',
+        paragraphs: [
+          'Trong hai ngày 27 và 28/11, 110 thí sinh thuộc 43 đội từ 11 tỉnh, thành phố bước vào vòng chung kết. Theo thể thức Hackathon, các đội có 6 giờ để thực hiện nhiệm vụ, hoàn thiện sản phẩm, sau đó trình diễn và bảo vệ trước hội đồng giám khảo.',
+          'Bài thi chú trọng khả năng làm chủ công nghệ, sáng tạo, tư duy phản biện và giải quyết vấn đề thực tiễn. Các sản phẩm trong cuộc thi hướng đến giáo dục, y tế, an toàn thông tin, dịch vụ công và môi trường.',
+        ],
+      },
+      {
+        heading: 'Những cái tên dẫn đầu',
+        paragraphs: [
+          'Ban tổ chức trao 2 giải Nhất, 7 giải Nhì, 14 giải Ba và các giải Khuyến khích.',
+          'Ở bảng B, hai học sinh Trần Huỳnh Gia Khiêm và Nguyễn Đức Trí (đội AI4Youth, Trường THPT chuyên Lê Quý Đôn, Đà Nẵng) giành giải Nhất.',
+          'Ở bảng C, giải Nhất thuộc về đội Vika của Trường Đại học Ngoại thương, gồm Khương Thị Hà Vi, Phạm Thái Hà và Trần Tuấn Kiệt. Theo nhà trường, dự án của đội là ứng dụng huấn luyện thể dục tại nhà. Ứng dụng dùng camera điện thoại nhận diện tư thế, phát hiện lỗi kỹ thuật và nhắc người tập bằng giọng nói tiếng Việt.',
+        ],
+      },
+      {
+        heading: 'Lời khuyên sau cuộc thi',
+        paragraphs: [
+          'PGS.TS Phạm Ngọc Hùng, Chủ tịch Hội đồng Giám khảo, nhận định sản phẩm ở bảng C nổi trội và đồng đều hơn nhờ sinh viên đã có nền tảng chuyên môn. Ông cho rằng các đội cần tiếp tục hoàn thiện sản phẩm, tiếp thu góp ý của chuyên gia và nâng cao năng lực làm chủ công nghệ.',
+          'Cuộc thi là một hoạt động của Trung ương Đoàn nhằm thực hiện Nghị quyết 57-NQ/TW của Bộ Chính trị, đồng thời phát hiện, bồi dưỡng tài năng trẻ về AI, khoa học dữ liệu và công nghệ số.',
+        ],
+      },
+    ],
+  },
 ]
 
 export function getNewsBySlug(slug: string): NewsItem | undefined {
